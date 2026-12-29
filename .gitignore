@@ -1,0 +1,69 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments and test scratch data
+.venv/
+.venv*/
+venv/
+env/
+.test-tmp-*/
+wheelhouse/
+
+# Frontend dependencies (keep src/, package.json, package-lock.json, and prebuilt dist/ optional)
+node_modules/
+.vite/
+npm-cache/
+.eslintcache
+
+# Local databases, evidence workspaces, and generated media/artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+forensic_workbench/workspace/
+m*_standalone/workspace/
+m*_standalone/workspace_data/
+m*_standalone/runtime_workspace/
+m*_standalone/runtime_data/
+storage/
+vendor_samples/
+audit_workspace/
+verification_workspace/
+PS09_independent_verification_deliverables/
+m4_datasets/
+
+# Historical reports, archives, and logs
+reports/
+*.log
+*.tmp
+*.junit.xml
+*.zip
+*.zip.part
+*.part
+*.tar
+*.tar.gz
+*.7z
+
+# Heavy AI model weights (distributed separately via GitHub Releases / setup_models)
+*.onnx
+*.pth
+*.pt
+*.bin
+*.safetensors
+m*_standalone/models/openvino/
+
+# Secrets, local keys, and IDE metadata
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+New Text Document.txt
+*- Copy.*
